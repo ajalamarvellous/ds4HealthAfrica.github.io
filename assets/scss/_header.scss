@@ -131,3 +131,21 @@
 		margin-left: 0;
 	}
 }
+// Archives dropdown (kept in sync with assets/css/main.css section 4.1)
+.navbar-custom {
+  .dropdown { position: relative; }
+  .dropdown-content {
+    display: none; position: absolute; right: 0; min-width: 180px;
+    padding: 6px 0; background-color: #000; z-index: 1000;
+    a {
+      display: block; padding: 8px 16px; color: #fff; font-size: 12px;
+      font-weight: 400; text-transform: uppercase; white-space: nowrap;
+      &:hover, &:focus { background-color: rgba(255, 255, 255, 0.1); text-decoration: none; }
+    }
+  }
+  .dropdown:hover .dropdown-content,
+  .dropdown:focus-within .dropdown-content { display: block; }
+  @media (max-width: 767px) {
+    .dropdown-content { display: block; position: static; background-color: transparent; padding: 0 0 6px 15px; }
+  }
+}

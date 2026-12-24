@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://datascienceforhealthafrica.site/sitemap.xml
